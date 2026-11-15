@@ -27,6 +27,7 @@ import LinkedListHome from "./modules/linked-list/pages/LinkedListHome";
 import LinkedListPage from "./modules/linked-list/pages/LinkedListPage";
 
 // Arrays Module
+import ArraysHome from "./modules/arrays/pages/ArraysHome";
 import ArrayTraversal from "./modules/arrays/pages/ArrayTraversal";
 
 // Scroll Helper
@@ -66,6 +67,7 @@ function App() {
         <Route path="/linked-list/operations" element={<LinkedListPage />} />
 
         {/* Arrays */}
+        <Route path="/learn/arrays" element={<ArraysHome />} />
         <Route path="/arrays/traversal" element={<ArrayTraversal />} />
 
         {/* 404 */}
