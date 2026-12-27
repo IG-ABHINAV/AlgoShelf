@@ -52,14 +52,6 @@ function App() {
         {/* Arrays */}
         <Route path="/learn/arrays" element={<ArraysHome />} />
         <Route path="/learn/arrays/operations" element={<ArrayOperations />} />
-
-        {/* Linked Lists */}
-        <Route path="/learn/linked-list" element={<LinkedListHome />} />
-        <Route path="/learn/linked-list/operations" element={<LinkedListPage />} />
-        <Route path="/linked-list" element={<LinkedListHome />} />
-        <Route path="/linked-list/operations" element={<LinkedListPage />} />
-        {/* Arrays */}
-        <Route path="/learn/arrays" element={<ArraysHome />} />
         <Route path="/arrays/traversal" element={<ArrayTraversal />} />
 
         {/* 404 */}
