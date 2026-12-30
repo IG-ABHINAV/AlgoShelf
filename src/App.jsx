@@ -56,6 +56,7 @@ function App() {
         {/* Arrays */}
         <Route path="/learn/arrays" element={<ArraysHome />} />
         <Route path="/learn/arrays/operations" element={<ArrayOperations />} />
+        <Route path="/arrays/traversal" element={<ArrayTraversal />} />
 
         {/* Linked Lists */}
 
